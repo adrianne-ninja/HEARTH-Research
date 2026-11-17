@@ -107,6 +107,9 @@ Status of each input is tracked in the tracker's **Kickoff Questions** and **Ass
 | `00_Project_Management/Week1_Plan.md` | Daily Week 1 tasks and deliverables |
 | `00_Project_Management/templates/` | Reusable Markdown templates (market research, competitor profile, operating model, risk research, meeting notes, weekly report) |
 | `01_Project_Materials/README.md` | Index of HEARTH-provided inputs; the inputs themselves are local only |
+| `03_Competitor_Analysis/research_methodology.md` | WS-B competitor method: 20 dimensions, evidence label + claim type, source tiers, conflict handling |
+| `03_Competitor_Analysis/Lofty/` | Pilot competitor study (C-01): executive summary, evidence log, profile, customer journey, HEARTH implications |
+| `00_Project_Management/data_handling_log.md` | Data-handling incidents and research safeguards (DH-001) |
 | `CLAUDE.md` | Research standards and boundaries for AI-assisted work in this repo |
 | `.gitignore` | Excludes confidential materials, credentials, OS/Office temp and lock files, local editor settings |
 

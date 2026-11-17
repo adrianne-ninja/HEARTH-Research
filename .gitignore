@@ -5,6 +5,13 @@
 01_Project_Materials/*
 !01_Project_Materials/README.md
 
+# --- Raw web captures of third-party pages/documents --------------------------
+# Kept locally as audit evidence for competitor research; not tracked (third-party
+# content, size, and possible personal data in documents). See research_methodology.md §6.10.
+03_Competitor_Analysis/_captures/
+# Local identifier blocklist for tools/fetch.sh (contains personal/company terms)
+03_Competitor_Analysis/tools/blocklist.local
+
 # --- Environment & credentials ----------------------------------------------
 .env
 .env.*

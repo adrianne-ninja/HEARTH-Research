@@ -36,6 +36,11 @@
 | T-007 | Log every HEARTH document received in the source log; save copies in `01_Project_Materials/` | Updated source log | PM |
 | T-008 | Begin official-source competitor comparison for the 6 memo-named organizations (official rules, terms, help pages) | First competitor profiles (C-01–C-06) | B |
 | T-009 | Write down selection criteria and shortlist 2–6 more comparables to reach 8–12; verify Propy's category (A-010) | Shortlist with reasons | B |
+| T-021 | Define the competitor research methodology (20 dimensions, claim type, source tiers, conflict handling) | `03_Competitor_Analysis/research_methodology.md` *(completed 2026-11-16)* | B |
+| T-022 | Pilot competitor study: Lofty (C-01), with a retrospective before scaling | `03_Competitor_Analysis/Lofty/` (4 files) *(completed 2026-11-16)* | B |
+| T-023 | Quality review of the Lofty pilot; methodology v1.1 (pathways, safeguards); log incident DH-001 | `Lofty/executive_summary.md`, methodology v1.1, `data_handling_log.md` *(completed 2026-11-16)* | B / PM |
+
+**Day 2 progress (recorded 2026-11-16):** T-021, T-022 and T-023 done. T-008 is in progress (C-01 done; C-02–C-06 not started). The kickoff tasks T-006 and T-007 are still open.
 
 ## Day 3 — Wed 18 Nov · Operating models & legal questions
 
@@ -83,3 +88,5 @@
 | Q-06 / Q-10 | Exact Day-10 date: is Day 1 = 16 Nov? Do US holidays (26–27 Nov) apply? | HEARTH lead |
 | Q-09 | Which tools and storage are approved for company materials? | HEARTH lead |
 | Q-17 | Kickoff and check-in times; who attends | HEARTH lead |
+| Q-19 | Which research tools are approved for public-source research, including on sites whose terms restrict automated access? | HEARTH lead |
+| Q-20 | What identity, if any, may be declared to services that require one for automated access (e.g., SEC EDGAR)? | HEARTH lead |

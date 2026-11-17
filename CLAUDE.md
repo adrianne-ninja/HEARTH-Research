@@ -85,6 +85,25 @@ These match the wording already used in the original tracker (`Verified from mem
   Excel — do not write to it.
 - External web research only when the researcher asks for it.
 
+## External research safeguards (added 2026-11-16 after incident DH-001)
+
+- **Never include HEARTH's project name, internal documents, people's names or emails, the company domain, or
+  internal identifiers (SRC/OM/A/R/Q/T numbers) in any external request** — URLs, search queries, request headers
+  (User-Agent), form fields, or instructions to research sub-agents. Use only public terms about the subject.
+- Use `03_Competitor_Analysis/tools/fetch.sh` for page retrieval (fixed neutral header; blocks identifiers).
+  Do not edit its User-Agent.
+- If a service asks automated clients to identify themselves (e.g., SEC EDGAR), **stop and ask the researcher** —
+  never invent or insert a contact identity (Q-20).
+- **Before any automated retrieval from a new site, complete the pre-retrieval checklist**
+  (`03_Competitor_Analysis/research_methodology.md` §6.9): research-tool authorization (Q-19), the site's terms
+  (scraping/automated-access clauses), `robots.txt`, and an identifier check. If terms prohibit automated access,
+  read individual pages only, or stop and ask.
+- Never bypass logins, paywalls, CAPTCHAs, rate limits or other access restrictions; never create accounts or
+  contact organizations.
+- Raw captures of third-party pages go in the git-ignored `03_Competitor_Analysis/_captures/`.
+- Log any possible data-handling issue in `00_Project_Management/data_handling_log.md` and tell the researcher
+  immediately.
+
 ## Conventions
 
 - IDs: sources `SRC-###`, assumptions/decisions `A-###`, legal/risk `R-###`, kickoff questions `Q-##`,
