@@ -39,9 +39,14 @@ Screenshots, if captured, go in `<Organization>/screenshots/` named `C-##_<page>
 |---|---|
 | Owner | Adrianne (Research analyst) |
 | Created | 2026-11-16 |
-| Methodology | v1.1 (2026-11-16, after quality review); HEARTH lead review pending (A-015) |
+| Methodology | v1.2 (2026-11-16, agent retrieval controls added in Batch 1); HEARTH lead review pending (A-015) |
 | C-01 Lofty | **Pilot complete and audited 2026-11-16** — `Lofty/` incl. `executive_summary.md` |
-| C-02 – C-12 | Not started |
-| Source | SRC-001 (assignment memo), p.2; competitor sources SRC-002 – SRC-024 |
+| C-04 Omaze / C-06 St. Jude Dream Home | **Batch 1 complete 2026-11-16** — evidence logs and executive summaries (with money-flow diagrams); critical gaps routed to manual review |
+| Comparison | `comparison_C01_C04_C06.md` — preliminary, decision-oriented (3 platforms) |
+| Batch 2 (executed 2026-11-17) | `RealT/` and `HGTV_Dream_Home/` (evidence logs, executive summaries); `comparison_C01_C02.md` (RealT vs Lofty); `comparison_C04_C05.md` (HGTV vs Omaze); `batch2_plan.md` §7 (progress 5 of 8–12; Batch 3 skill candidates) |
+| Batch 3 (executed 2026-11-17) | `Propy/` (C-03, infrastructure comparable; A-010 resolved provisionally); `Skill_Competitions/` (C-07 Maine inn 2015, C-08 Alberta 2019); **`competitor_synthesis.md`** — 8-comparable matrix (6 organizations + 2 case studies) |
+| Batch 4 (executed 2026-11-17) | `Arrived/` (C-09), `Rafflebox/` (C-10, replacement), `Raffall/` (C-11, researched — not counted); **final preliminary `competitor_synthesis.md`: 8 organizations + 2 case studies** |
+| C-02, C-03, C-05, C-07 – C-12 | Not started |
+| Source | SRC-001 (assignment memo), p.2; competitor sources SRC-002 – SRC-048 |
 
 Every output in this folder ends with **Recommendation / Evidence / Risks / Open questions** (SRC-001 p.5).

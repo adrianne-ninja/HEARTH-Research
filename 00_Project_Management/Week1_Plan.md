@@ -39,33 +39,54 @@
 | T-021 | Define the competitor research methodology (20 dimensions, claim type, source tiers, conflict handling) | `03_Competitor_Analysis/research_methodology.md` *(completed 2026-11-16)* | B |
 | T-022 | Pilot competitor study: Lofty (C-01), with a retrospective before scaling | `03_Competitor_Analysis/Lofty/` (4 files) *(completed 2026-11-16)* | B |
 | T-023 | Quality review of the Lofty pilot; methodology v1.1 (pathways, safeguards); log incident DH-001 | `Lofty/executive_summary.md`, methodology v1.1, `data_handling_log.md` *(completed 2026-11-16)* | B / PM |
+| T-024 | Prepare Batch 1 research plans: C-04 Omaze (Pathway B), C-06 St. Jude Dream Home (Pathway C); three-platform comparison skeleton | `Omaze/research_plan.md`, `St_Jude_Dream_Home/research_plan.md`, `comparison_C01_C04_C06.md` *(completed 2026-11-16)* | B |
+| T-025 | Batch 1 research: Omaze and St. Jude Dream Home (web search + page-reading tools only; no SEC requests) | Evidence logs + executive summaries; tracker *(completed 2026-11-16)* | B |
+| T-026 | Complete the preliminary three-platform comparison (after T-025) | `comparison_C01_C04_C06.md` *(completed 2026-11-16)* | B |
 
-**Day 2 progress (recorded 2026-11-16):** T-021, T-022 and T-023 done. T-008 is in progress (C-01 done; C-02–C-06 not started). The kickoff tasks T-006 and T-007 are still open.
+**Day 2 progress (recorded 2026-11-16):** T-021–T-026 done. T-008 is in progress (C-01, C-04, C-06 done; C-02, C-03, C-05 not started). Critical Batch 1 gaps need manual review by the researcher (Omaze: who holds the house; St. Jude: ownership and under-sale terms). The kickoff tasks T-006 and T-007 are still open.
 
 ## Day 3 — Wed 18 Nov · Operating models & legal questions
 
 | ID | Task | Deliverable | WS |
 |---|---|---|---|
-| T-010 | Draft parties/roles map for Models 12, 04, 13 and fractional/tokenized investment, using `operating_model_template.md` | OM-01–OM-04 drafts (not approved) | C |
-| T-011 | Turn the memo's gating issues into questions for counsel (R-004–R-014); add more as research surfaces them | Legal/risk question list v0 | C |
+| T-010 | Draft parties/roles map for Models 12, 04, 13 and fractional/tokenized investment, using `operating_model_template.md` | OM-01–OM-04 drafts (not approved) *(completed 2026-11-16: `04_Operating_Models/preliminary_model_comparison.md`, `money_flows.md`)* | C |
+| T-011 | Turn the memo's gating issues into questions for counsel (R-004–R-014); add more as research surfaces them | Legal/risk question list v0 *(in progress: R-004–R-026 drafted)* | C |
 | T-012 | Check-in #1 (20–30 min): blockers, emerging evidence, priorities | Check-in notes | PM |
+| T-027 | Batch 1 targeted corrections; retrieval-method status table | Corrected Batch 1 summaries; `data_handling_log.md` *(completed 2026-11-16)* | B / PM |
+| T-028 | Preliminary comparison and money flows for Models 12, 04, 13 and fractional investment | `04_Operating_Models/` (3 files) *(completed 2026-11-16)* | C |
+| T-029 | Variable dictionary for WS-D/WS-G (no values) | `06_Financial_Analysis/pilot_variables.md` *(completed 2026-11-16)* | D / G |
+
+**Day 3 progress (recorded 2026-11-16):** T-010, T-016, T-027–T-029 done; T-011 in progress (R-004–R-026); T-012 (check-in) not held. Existing research and memo only; retrieval methods remain suspended (data_handling_log.md).
 
 ## Day 4 — Thu 19 Nov · Market & users
 
 | ID | Task | Deliverable | WS |
 |---|---|---|---|
-| T-013 | Map users and decision-makers per segment, keeping real-estate, prize-platform and tokenization segments separate; record demand signals and barriers with sources | Market brief draft (outline + sourced notes) | A |
-| T-014 | Draft target-segment hypotheses (H-001–H-007) and a prioritized interview/question list | Hypotheses + interview list v0 | A |
-| T-015 | Continue competitor matrix; aim for at least 6 organizations with primary-source entries | Competitor matrix update | B |
+| T-013 | Map users and decision-makers per segment, keeping real-estate, prize-platform and tokenization segments separate; record demand signals and barriers with sources | Market brief draft (outline + sourced notes) — `02_Market_Research/customer_segmentation.md`, `market_research_brief.md` *(completed 2026-11-17)* | A |
+| T-014 | Draft target-segment hypotheses (H-001–H-007) and a prioritized interview/question list | Hypotheses + interview list v0 — `customer_hypotheses.md` (H-001 – H-019), `interview_questions.md` *(completed 2026-11-17)* | A |
+| T-030 | Market opportunity frameworks (4 separate markets; methods only) and research source plan | `market_opportunity_framework.md`; `research_source_plan.md` *(completed 2026-11-17)* | A |
+| T-031 | Link customer evidence to WS-D/WS-G variables (V-017 added) | `market_opportunity_framework.md` §6; `pilot_variables.md` *(completed 2026-11-17)* | A |
+| T-015 | Continue competitor matrix; aim for at least 6 organizations with primary-source entries | Competitor matrix update *(completed 2026-11-17 after Batches 2–3: 6 organizations + 2 skill-contest case studies; `competitor_synthesis.md`)* | B |
+
+**Day 4 progress (recorded 2026-11-17):** T-013, T-014, T-030, T-031 done from existing research and the memo; no customer contact, no retrieval, no market sizes. T-015 not started (blocked on Q-19 for retrieval).
 
 ## Day 5 — Fri 20 Nov · Synthesis & Week 1 checkpoint
 
 | ID | Task | Deliverable | WS |
 |---|---|---|---|
-| T-016 | Draft the outline of candidate paths (memo Week 1 checkpoint), presented as research directions rather than recommendations | `04_Operating_Models/candidate_paths_outline.md` | C |
-| T-017 | Write the Week 1 report (Recommendation / Evidence / Risks / Open questions) | `weekly_reports/2026-11-20_week-1.md` | PM |
+| T-016 | Draft the outline of candidate paths (memo Week 1 checkpoint), presented as research directions rather than recommendations | `04_Operating_Models/candidate_paths_outline.md` *(completed 2026-11-16)* | C |
+| T-017 | Write the Week 1 report (Recommendation / Evidence / Risks / Open questions) | `weekly_reports/Week1_Research_Summary.md` *(completed 2026-11-17)* | PM |
 | T-018 | Check-in #2: confirm Week 2 priorities, Day-10 date and review attendees | Check-in notes | PM |
-| T-019 | Quality pass: every claim has a source ID and access date; assumptions register has an owner and status on every row | Clean source log + register | PM |
+| T-019 | Quality pass: every claim has a source ID and access date; assumptions register has an owner and status on every row | Clean source log + register *(carried to Week 2 as T-035)* | PM |
+| T-032 | Preliminary model-agnostic feature inventory (not a PRD) | `07_MVP_Requirements/preliminary_feature_inventory.md` *(completed 2026-11-17)* | E |
+| T-033 | Management decision brief (8 leadership inputs) | `management_decision_brief.md` *(completed 2026-11-17)* | PM |
+| T-034 | Week 2 plan (immediate vs. blocked tasks) | `Week2_Plan.md` *(completed 2026-11-17)* | PM |
+
+**Day 5 progress (recorded 2026-11-17):** T-017, T-032–T-034 done. Not done in Week 1: kickoff and HEARTH inputs (T-003–T-007), check-ins (T-012, T-018), competitor matrix to 6 (T-015, blocked on Q-19), quality pass (T-019 → T-035). See `Week2_Plan.md`.
+
+---
+
+**Week 1 close (recorded 2026-11-17):** competitor benchmarking 8 qualifying organizations + 2 case studies (T-008, T-015, T-046, T-047, T-053, T-054); operating-role comparison and final Week 1 report (T-055). Still open: kickoff and HEARTH inputs (T-003–T-007), check-ins (T-012, T-018), quality pass (T-035). Q-19 approver name/date not yet recorded.
 
 ---
 
@@ -90,3 +111,6 @@
 | Q-17 | Kickoff and check-in times; who attends | HEARTH lead |
 | Q-19 | Which research tools are approved for public-source research, including on sites whose terms restrict automated access? | HEARTH lead |
 | Q-20 | What identity, if any, may be declared to services that require one for automated access (e.g., SEC EDGAR)? | HEARTH lead |
+| Q-21 | Maximum capital/commitment HEARTH will have outstanding on a property/prize before receipts cover it (funding-exposure limit) | HEARTH founders |
+| Q-18 | May customers, owners, charities and sponsors be contacted for interviews, and under what identity/disclosure rules? (blocks WS-A validation) | HEARTH lead |
+| Q-22 | Budget for paid datasets/survey panels; expected interviews per segment; existing audiences or contacts | HEARTH lead |

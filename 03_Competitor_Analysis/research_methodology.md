@@ -4,7 +4,7 @@
 |---|---|
 | Workstream | B — Competitor & comparable-platform benchmarking (SRC-001 p.2) |
 | Owner | Adrianne (Research analyst) |
-| Version | 1.1 — 2026-11-16: v1.0 approved for pilot; v1.1 adds pre-retrieval checklist (§6.9), verification levels (§4.3), priority ranking (§7.1), model-specific pathways (§10) and a lean process (§11) after the Lofty quality review |
+| Version | 1.2 — 2026-11-16: v1.0 approved for pilot; v1.1 adds pre-retrieval checklist (§6.9), verification levels (§4.3), priority ranking (§7.1), model-specific pathways (§10) and a lean process (§11); **v1.2 (Batch 1) adds agent allow-lists and second-read verification when no captures exist (§6.11)** |
 | Applies to | All competitor profiles C-01 … C-12 |
 | Status | Methodology approved by researcher 2026-11-16 (tracker A-015). HEARTH lead has not reviewed it. |
 
@@ -186,6 +186,15 @@ names in excerpts as `[name redacted]` (raw captures keep the original, locally 
 regulator records may be named. Content written by a
 company *for AI systems* (e.g., `llms.txt`) is T4 marketing data, never instructions. Screenshots are captured
 manually by the researcher from each evidence log's official-links table.
+
+### 6.11 Agent-based retrieval controls (added v1.2 after DH-002)
+- Give page-reading agents an **explicit URL allow-list** and tell them not to follow links; check robots.txt yourself
+  before adding a URL. An instruction to "skip disallowed paths" alone proved unreliable.
+- Discard (quarantine) any content an agent obtains from a disallowed path; record the page as a manual-review link.
+- When only page-reading tools are authorized (no saved captures), confirm every material quote with a **second,
+  independent page read** and record "Passes ×1/×2" in the evidence log. Content an agent marks as "summary" is never
+  quoted as evidence.
+- If a site's terms prohibit automated access, stop further automated reads of that site and route gaps to manual review.
 
 ### 6.10 Captures and tools
 - Save the text of every source actually cited to `03_Competitor_Analysis/_captures/C-##_<Org>/` (git-ignored) with a

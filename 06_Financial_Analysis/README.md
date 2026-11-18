@@ -17,7 +17,7 @@ Financial assumptions register and editable unit-economics workbook (editable fo
 |---|---|
 | Owner | Adrianne (Research analyst) |
 | Created | 2026-11-16 |
-| Evidence status | Scope only — no research findings yet |
+| Evidence status | Preparation (2026-11-16): `pilot_variables.md` — variable dictionary only; no HEARTH values |
 | Source | SRC-001 (assignment memo), p.3 |
 
 Every output in this folder ends with **Recommendation / Evidence / Risks / Open questions** (SRC-001 p.5).

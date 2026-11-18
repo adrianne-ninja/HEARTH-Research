@@ -105,11 +105,21 @@ Status of each input is tracked in the tracker's **Kickoff Questions** and **Ass
 | `00_Project_Management/HEARTH_Research_Tracker_v2.xlsx` | Active tracker: tasks, source log, assumptions & decisions register, competitor matrix, operating models, customer hypotheses, legal/risk questions, kickoff questions |
 | `00_Project_Management/HEARTH_Research_Tracker.xlsx` | Original tracker, preserved unchanged (superseded by v2) |
 | `00_Project_Management/Week1_Plan.md` | Daily Week 1 tasks and deliverables |
+| `00_Project_Management/Week2_Plan.md` | Week 2 plan: immediate vs. blocked tasks, Day-10 checkpoint |
+| `00_Project_Management/management_decision_brief.md` | One-page list of leadership inputs needed |
+| `00_Project_Management/weekly_reports/Week1_Research_Summary.md` | Week 1 executive report (final, 2026-11-17) |
 | `00_Project_Management/templates/` | Reusable Markdown templates (market research, competitor profile, operating model, risk research, meeting notes, weekly report) |
 | `01_Project_Materials/README.md` | Index of HEARTH-provided inputs; the inputs themselves are local only |
 | `03_Competitor_Analysis/research_methodology.md` | WS-B competitor method: 20 dimensions, evidence label + claim type, source tiers, conflict handling |
 | `03_Competitor_Analysis/Lofty/` | Pilot competitor study (C-01): executive summary, evidence log, profile, customer journey, HEARTH implications |
-| `00_Project_Management/data_handling_log.md` | Data-handling incidents and research safeguards (DH-001) |
+| `03_Competitor_Analysis/comparison_C01_C04_C06.md` | Preliminary comparison: Lofty vs. Omaze vs. St. Jude Dream Home |
+| `03_Competitor_Analysis/competitor_synthesis.md` | **Final preliminary competitor synthesis: 8 qualifying organizations + 2 case studies** (Raffall researched, not counted) |
+| `03_Competitor_Analysis/<Org>/` | Per-competitor evidence logs and executive summaries (Lofty, RealT, Propy, Omaze, HGTV Dream Home, St. Jude, Arrived, Rafflebox; Skill_Competitions; Raffall) |
+| `02_Market_Research/` | WS-A: market research brief, customer segmentation, market opportunity framework, customer hypotheses, interview questions, research source plan |
+| `04_Operating_Models/` | WS-C: preliminary model comparison (incl. operator / platform / hybrid roles), money flows, candidate-paths outline |
+| `06_Financial_Analysis/pilot_variables.md` | WS-D/G variable dictionary (no values) |
+| `07_MVP_Requirements/preliminary_feature_inventory.md` | WS-E preliminary feature inventory (not a PRD) |
+| `00_Project_Management/data_handling_log.md` | Data-handling incidents, retrieval-method status and research safeguards (DH-001 – DH-005) |
 | `CLAUDE.md` | Research standards and boundaries for AI-assisted work in this repo |
 | `.gitignore` | Excludes confidential materials, credentials, OS/Office temp and lock files, local editor settings |
 
